@@ -18,7 +18,6 @@
 .decorated-zone {
   position: relative;
   min-block-size: 668px;
-  block-size: 100vh;
   block-size: 100svh;
   padding: var(--page-padding);
 }
@@ -86,7 +85,7 @@
 .header__theme-menu-button {
   display: block;
   border: 1px solid transparent;
-  padding: 1px 12px 3px;
+  padding: 2px 12px 3px;
   background: transparent;
   color: var(--menu-color);
   line-height: 1;
@@ -115,7 +114,7 @@
 }
 
 .header__title {
-  text-shadow: 4px 4px var(--accent-color);
+  text-shadow: 4px 4px var(--header-shadow-color, var(--accent-color));
 }
 
 .header__description {

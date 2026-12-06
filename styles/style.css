@@ -209,11 +209,7 @@
   }
 
   .section_side-title {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .section_side-title .section__body {
-    grid-column: span 2;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 
   .section_factors .section__title {
@@ -261,6 +257,14 @@
 }
 
 @media (width >= 1024px) {
+  .section_side-title {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .section_side-title .section__body {
+    grid-column: span 2;
+  }
+
   .header__theme-menu {
     align-self: start;
     justify-self: center;

@@ -11,7 +11,7 @@
   line-height: 1.3;
 }
 
-.page :is(h2, h3, h4) {
+.page :where(h2, h3, h4) {
   font-size: inherit;
 }
 
@@ -110,7 +110,7 @@
 
 .page-title {
   color: var(--heading-color);
-  font-size: var(--title-size);
+  font-size: min(var(--title-size), 31vw);
   line-height: 0.825;
 }
 

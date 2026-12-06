@@ -4,16 +4,28 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
-      <nav class="header__theme-menu">
+      <span class="header__rec" aria-hidden="true">REC</span>
+      <nav class="header__theme-menu" aria-label="Цветовая тема">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_type_light"
+              type="button"
             >
               День
             </button>
@@ -21,6 +33,7 @@
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_active header__theme-menu-button_type_auto"
+              type="button"
               disabled
             >
               Авто
@@ -29,12 +42,152 @@
           <li class="header__theme-menu-item">
             <button
               class="header__theme-menu-button header__theme-menu-button_type_dark"
+              type="button"
             >
               Неон
             </button>
           </li>
         </ul>
       </nav>
+      <h1 class="page-title header__title">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+    <main class="content">
+      <section class="section section_side-title">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__body">
+          <article class="card">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>
+              Особенно сложно сосредоточиться, когда задач много и все они важные.
+              Кажется, что лучше делать несколько дел одновременно, но мозг просто
+              быстро переключается между ними. По данным
+              <a href="https://www.apa.org/topics/research/multitasking">исследований</a>,
+              на каждое переключение нужно время,
+              поэтому работа идёт медленнее. Когда приходится держать в голове
+              сразу несколько дел, легче отвлечься и сложнее вернуться к тому,
+              на чём вы остановились.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Дофамин</h3>
+            <p>
+              С уведомлениями, играми и короткими видео награду можно получить
+              почти сразу. У сложной задачи она отложена, и удерживать внимание
+              труднее. Как только становится скучно, рука сама тянется к телефону.
+              На одно сообщение уходит всего минута, зато после него мозгу опять
+              нужно вспомнить, о чём он думал до этого.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_factors">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__body">
+          <article class="card">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>
+              Когда вы пишете текст, отвечаете на сообщения и параллельно слушаете
+              лекцию, ни одно дело не получает всего вашего внимания. Чем чаще вы
+              переключаетесь, тем больше времени тратите на то, чтобы вспомнить
+              контекст. Попробуйте на время оставить открытым только то, что нужно
+              для текущей задачи.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Еда</h3>
+            <p>
+              Пропущенный обед легко заметить по навязчивым мыслям о еде. Слишком
+              плотная порция тоже может помешать: после неё хочется отдохнуть.
+              Если работа предстоит долгая, полезнее заранее выделить время на
+              обычный приём пищи и держать рядом воду.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Гаджеты</h3>
+            <p>
+              Даже короткое уведомление прерывает ход мысли. Если рядом лежит
+              телефон, легко проверить, кто написал, а потом по привычке открыть
+              ещё пару приложений. На время работы можно отключить уведомления
+              или убрать устройство туда, где экран не будет на виду.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_side-title">
+        <h2 class="section__title">
+          Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)
+        </h2>
+        <div class="section__body">
+          <h3 class="title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Представьте небо и облака</h4>
+            <p>
+              Попробуйте несколько минут следить за дыханием. Если появится мысль,
+              представьте её облаком, которое проплывает по небу. Когда поймаете
+              себя на том, что снова обдумываете список дел, вернитесь к дыханию.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Включите музыку</h4>
+            <p>
+              Тихая музыка без слов может заглушить звуки вокруг. Если вы вдруг
+              замечаете, что прислушиваетесь к мелодии вместо работы, попробуйте
+              выключить её или поставить ровный фоновый шум.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Прогуляйтесь</h4>
+            <p>
+              Когда внимание рассеивается, выйдите ненадолго на улицу. Можно просто
+              пройтись вокруг дома и посмотреть по сторонам. К работе проще
+              вернуться, если заранее решить, с какого шага вы продолжите.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Хорошо ешьте</h4>
+            <p>
+              Оставляйте время на завтрак и обед, даже если дел много. Приготовьте
+              заранее то, что сможете съесть во время перерыва, чтобы не отвлекаться
+              на поиски еды посреди задачи.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Читайте</h4>
+            <p>
+              Начните с нескольких страниц книги или длинной статьи. Отложите
+              телефон и дайте себе время погрузиться в текст. Если чтение даётся
+              с трудом, попробуйте вернуться к нему в более спокойной обстановке.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="gallery">
+        <h2 class="title-decor">А можно в картинках?</h2>
+        <ul class="gallery__list">
+          <li class="gallery__item gallery__item_sunset">
+            <img class="gallery__image" src="./images/sunset.png" alt="Розовый закат над морем и горами" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_ice-cream">
+            <img class="gallery__image" src="./images/ice-cream.png" alt="Два рожка мороженого с разноцветными шариками" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_tape">
+            <img class="gallery__image" src="./images/tape.png" alt="Аудиокассета на фоне неба" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_books">
+            <img class="gallery__image" src="./images/books.png" alt="Стопка книг рядом с чашкой" loading="lazy" />
+          </li>
+          <li class="gallery__item gallery__item_street">
+            <img class="gallery__image" src="./images/street.png" alt="Городская улица в розовых и синих тонах" loading="lazy" />
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <h2 class="page-title footer__title">focus</h2>
+    </footer>
   </body>
 </html>
